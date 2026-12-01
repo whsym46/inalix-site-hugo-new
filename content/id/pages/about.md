@@ -69,9 +69,6 @@ sidebar_card:
   icon: stmicon-notebook_b
   text: Kami memberikan nilai terbaik bagi mitra kami melalui penyempurnaan alur kerja dan struktur biaya yang efisien secara berkelanjutan.
   bg_image: https://images.unsplash.com/photo-1487611459768-bd414656ea10
-aliases:
-  - /about
-  - /about/
 ---
 
 PT INALIX didirikan pada 10 Juni 2002. Berakar dari semangat untuk memajukan Teknologi Informasi (TI) nasional serta mengoptimalkan mekanisme manajemen pengetahuan, INALIX hadir untuk menumbuhkan generasi bangsa yang berorientasi pada kemajuan teknologi.

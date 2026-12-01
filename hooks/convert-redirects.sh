@@ -8,8 +8,9 @@ NGINX_CONF_DEST="$PUBLIC_DIR/_redirects.conf"
 echo "# Auto-generated from _redirects" > "$NGINX_CONF_DEST"
 
 if [ -f "$REDIRECTS_SRC" ]; then
-  while IFS= read -r line; do
-    # Lewati komentar dan baris kosong
+  while IFS= read -r line || [ -n "$line" ]; do
+    # Hapus CR (\r) jika ada dan lewati komentar atau baris kosong
+    line=$(printf '%s' "$line" | tr -d '\r')
     case "$line" in
       \#*|"") continue ;;
     esac
@@ -17,11 +18,26 @@ if [ -f "$REDIRECTS_SRC" ]; then
     # Parse: /source /target status
     # shellcheck disable=SC2086
     set -- $line
+    [ $# -lt 2 ] && continue
     from="$1"; to="$2"; status="${3:-301}"
 
-    # Konversi wildcard (/*) ke regex Nginx
-    from_regex=$(echo "$from" | sed 's|/\*|/(.*)|')
-    to_regex=$(echo "$to" | sed 's|:splat|$1|')
+    # Hapus tanda '!' dari status Netlify (misal 301! -> 301)
+    status="${status%!}"
+
+    # Konversi wildcard (/*) atau trailing slash opsional ke regex Nginx
+    case "$from" in
+      *"/*"*)
+        from_regex=$(printf '%s' "$from" | sed 's|/\*|/(.*)|')
+        ;;
+      "/")
+        from_regex="/"
+        ;;
+      *)
+        from_clean="${from%/}"
+        from_regex="${from_clean}/?"
+        ;;
+    esac
+    to_regex=$(printf '%s' "$to" | sed 's|:splat|$1|')
 
     # Hanya tangani 301/302
     if [ "$status" = "301" ]; then

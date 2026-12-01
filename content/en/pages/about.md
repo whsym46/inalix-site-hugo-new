@@ -73,9 +73,6 @@ sidebar_card:
   icon: stmicon-notebook_b
   text: We provide the best value to our customers by continuously refining our processes and cost structure.
   bg_image: https://images.unsplash.com/photo-1487611459768-bd414656ea10
-aliases:
-  - /about
-  - /about/
 ---
 
 PT. INALIX was established on June 10th, 2002. With the spirits for developing Indonesian Information Technology (IT) and optimizing the knowledge management mechanism, Inalix is intended to create a technology-minded people for the nation.

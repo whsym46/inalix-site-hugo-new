@@ -1,32 +1,27 @@
 ---
 title: Tentang Perusahaan
-slug: about-us
-aliases:
-  - /about
-  - /about/
+slug: about
 type: about
 layout: list
 history_image: /images/img-header-03.webp
 history_title: Sejarah & Perjalanan INALIX
-
 timeline:
-  - year: 2002
+  - year: '2002'
     title: Pendirian & Fondasi Teknologi
     description: PT INALIX resmi didirikan pada 10 Juni 2002 dengan visi kemandirian teknologi nasional, berawal dari keberhasilan migrasi sistem FIDS di Bandara Internasional Hang Nadim Batam dan Bandara Sepinggan Balikpapan.
     image: /images/slider-new1.webp
-  - year: 2010
+  - year: '2010'
     title: Ekspansi Sistem Bandara Nasional
     description: Kemitraan strategis bersama PT Angkasa Pura I dan PT Angkasa Pura II terus berkembang pesat. Solusi INALIX-FIDS, Airport ID-Card System, dan Automatic Announcement System diimplementasikan di berbagai bandara utama di seluruh penjuru Indonesia.
     image: /images/slider-new2.webp
-  - year: 2020
+  - year: '2020'
     title: Integrasi Solusi Mutakhir & Industri
     description: Memperluas kapabilitas teknologi ke sistem operasi bandara terpadu, mencakup AODB (Airport Operation Data Base), A-CDM (Airport Collaborative Decision Making), Master Clock terpusat, hingga otomasi industri modern.
     image: /images/slider-new1.webp
-  - year: 2024
+  - year: '2024'
     title: Transformasi Digital Berkelanjutan
     description: Berdiri kokoh sebagai mitra terpercaya penyedia solusi Airport IT dan otomasi industri di Indonesia, berkomitmen menghadirkan infrastruktur teknologi yang modular, aman, tangguh, dan adaptif.
     image: /images/slider-new2.webp
-
 culture_banner:
   title: Kami berintegritas pada jati diri kami dan berkomitmen selalu memberikan performa terbaik.
   text: Kami percaya pada keunggulan hasil kerja. Bukan sekadar slogan, melainkan dedikasi, fokus, dan kerja keras yang kami buktikan secara nyata. Kami meyakini setiap individu mampu mencapai potensi terbaiknya dan menaklukkan tantangan melalui budaya kerja serta etos yang solid.
@@ -74,6 +69,9 @@ sidebar_card:
   icon: stmicon-notebook_b
   text: Kami memberikan nilai terbaik bagi mitra kami melalui penyempurnaan alur kerja dan struktur biaya yang efisien secara berkelanjutan.
   bg_image: https://images.unsplash.com/photo-1487611459768-bd414656ea10
+aliases:
+  - /about
+  - /about/
 ---
 
 PT INALIX didirikan pada 10 Juni 2002. Berakar dari semangat untuk memajukan Teknologi Informasi (TI) nasional serta mengoptimalkan mekanisme manajemen pengetahuan, INALIX hadir untuk menumbuhkan generasi bangsa yang berorientasi pada kemajuan teknologi.

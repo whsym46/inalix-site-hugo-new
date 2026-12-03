@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+{{ with site.BaseURL }}Sitemap: {{ "sitemap.xml" | absURL }}{{ end }}

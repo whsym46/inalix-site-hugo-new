@@ -1,3 +1,25 @@
+# 301 Redirects: WordPress -> Hugo (inalix.com)
+/privacy                                             /privacy-policy/ 301!
+/about-us                                            /about/ 301!
+/id/about-us                                         /id/about/ 301!
+/airport-solutions                                   /products/airport-solutions/ 301!
+/industrial-solutions                                /products/industrial-solutions/ 301!
+/product-service/aeronautical-billing-system         /products/aeronautical-billing-system/ 301!
+/product-service/master-clock-system                 /products/master-clock-system/ 301!
+/product-service/airport-operational-database-system /products/airport-operational-database-system/ 301!
+/product-service/automatic-announcement-system       /products/automatic-announcement-system/ 301!
+/product-service/flight-information-display-system   /products/flight-information-display-system/ 301!
+/product-service/digital-signage-video-wall-system   /products/digital-signage-videowall-system/ 301!
+/product-service/control-instrument                  /sub-categories/control-instrument/ 301!
+/product-service/electrical                          /sub-categories/electrical/ 301!
+/product-service/mechanical                          /sub-categories/mechanical/ 301!
+/product-service/fire-safety                         /sub-categories/fire-safety/ 301!
+/product-service/electronical                        /sub-categories/electronical/ 301!
+/product-service/resource-management-system          /products/resources-management-system/ 301!
+/product-service/airport-portal                      /products/airport-portal/ 301!
+/product-service/airport-collaboration-decision-making /products/airport-collaboration-decision-making/ 301!
+/product-service/x-aivision                          /products/x-aivision/ 301!
+
 # Redirect legacy /en/ URLs ke root (tanpa /en/)
 /en/*      /:splat            301!
 /en        /                  301!

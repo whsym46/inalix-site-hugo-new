@@ -1,3 +1,3 @@
 ---
-name: Project
+name: Project Division
 ---

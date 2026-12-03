@@ -2,6 +2,7 @@ const fs = require('fs');
 const path = require('path');
 
 const publicDir = path.join(__dirname, '../public');
+const redirectsFile = path.join(__dirname, '../_redirects');
 const teamDir = path.join(publicDir, 'team');
 const enDir = path.join(publicDir, 'en');
 const enTeamDir = path.join(enDir, 'team');
@@ -21,6 +22,20 @@ function createRedirectHtml(targetUrl) {
   </body>
 </html>
 `;
+}
+
+function writeStaticRedirect(fromPath, targetUrl) {
+  const normalizedFrom = fromPath.replace(/^\/+|\/+$/g, '');
+  const normalizedTarget = targetUrl.replace(/^\/+|\/+$/g, '');
+  if (!normalizedFrom || normalizedFrom === normalizedTarget) {
+    return;
+  }
+
+  const destDir = path.join(publicDir, normalizedFrom);
+  if (!fs.existsSync(destDir)) {
+    fs.mkdirSync(destDir, { recursive: true });
+  }
+  fs.writeFileSync(path.join(destDir, 'index.html'), createRedirectHtml(targetUrl));
 }
 
 // 1. Pastikan /en/ redirect ke /
@@ -53,4 +68,26 @@ if (fs.existsSync(teamDir)) {
   }
 }
 
-console.log('Legacy /en/ redirects generated successfully.');
+// 4. Generate static HTML redirect fallback untuk seluruh rule non-wildcard di _redirects
+let customRedirectCount = 0;
+if (fs.existsSync(redirectsFile)) {
+  const lines = fs.readFileSync(redirectsFile, 'utf8').split(/\r?\n/);
+  for (const rawLine of lines) {
+    const line = rawLine.trim();
+    if (!line || line.startsWith('#')) continue;
+
+    const parts = line.split(/\s+/);
+    if (parts.length < 2) continue;
+
+    const from = parts[0];
+    const to = parts[1];
+    const status = (parts[2] || '301').replace(/!$/, '');
+
+    if ((status === '301' || status === '302') && !from.includes('*')) {
+      writeStaticRedirect(from, to);
+      customRedirectCount++;
+    }
+  }
+}
+
+console.log(`Legacy /en/ and ${customRedirectCount} _redirects HTML fallbacks generated successfully.`);

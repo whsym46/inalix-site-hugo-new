@@ -20,8 +20,9 @@ theme_default = "light" # available options [light/dark/system]
 product_fallback_image = "images/img-product-placeholder.webp"
 # Main Sections
 mainSections = ["blog"]
-# contact form action
-contact_form_action = "https://forms.un-static.com/forms/9b1269a25198e6270dab46ba72c3c7917e23738d" # contact form works with [https://airform.io/] or [https://formspree.io]
+# contact form action (Web3Forms)
+contact_form_action = "https://api.web3forms.com/submit"
+web3forms_access_key = "0eb5c0e3-9514-4460-9004-3f05d987497a"
 # google tag manager, see https://developers.google.com/tag-manager/
 google_tag_manager = "" # example: G-XXXXXXXXXX
 google_adsense = ""     # example: ca-pub-xxxxxxxxxxxxxxxx

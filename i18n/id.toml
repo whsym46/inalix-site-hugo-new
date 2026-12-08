@@ -234,6 +234,27 @@ other = "Rincian Kebutuhan atau Pesan Anda *"
 [form_submit_btn]
 other = "KIRIM PESAN SEKARANG"
 
+[form_sending_btn]
+other = "MENGIRIM..."
+
+[form_email_subject]
+other = "Pertanyaan Baru dari Website INALIX"
+
+[form_success_msg]
+other = "Terima kasih! Pesan Anda telah berhasil terkirim. Tim kami akan segera menghubungi Anda dalam 1x24 jam kerja."
+
+[form_error_msg]
+other = "Maaf, terjadi kendala saat mengirim pesan. Silakan coba lagi atau hubungi kami langsung melalui info@inalix.com."
+
+[form_privacy_prefix]
+other = "Dengan mengirim formulir ini, Anda menyetujui"
+
+[form_privacy_link]
+other = "Kebijakan Privasi"
+
+[form_privacy_suffix]
+other = " kami. Mohon tidak menyertakan dokumen atau informasi rahasia (NDA)."
+
 [faq_title]
 other = "Pertanyaan yang Sering Diajukan"
 

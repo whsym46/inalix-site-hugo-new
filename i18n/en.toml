@@ -234,6 +234,27 @@ other = "Project Details or Your Message *"
 [form_submit_btn]
 other = "SEND INQUIRY NOW"
 
+[form_sending_btn]
+other = "SENDING..."
+
+[form_email_subject]
+other = "New Inquiry from INALIX Website"
+
+[form_success_msg]
+other = "Thank you! Your inquiry has been sent successfully. Our team will get back to you within 1 business day."
+
+[form_error_msg]
+other = "Sorry, something went wrong while sending your message. Please try again or email us directly at info@inalix.com."
+
+[form_privacy_prefix]
+other = "By submitting this form, you agree to our"
+
+[form_privacy_link]
+other = "Privacy Policy"
+
+[form_privacy_suffix]
+other = ". Please avoid including confidential or NDA-protected documents."
+
 [faq_title]
 other = "Frequently Asked Questions"
 
